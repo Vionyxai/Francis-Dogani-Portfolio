@@ -14,7 +14,7 @@ A single-page UGC portfolio for **Francis Dogani** — professional basketball p
 REPO:     francis-dogani-portfolio
 OWNER:    resolve from `gh auth status` (the authenticated account)
 BRANCH:   main
-HOST:     GitHub Pages
+HOST:     Vercel
 DOMAIN:   (none yet)
 ```
 

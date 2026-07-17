@@ -16,4 +16,4 @@ Inlines everything in `assets/` into a self-contained `index.html`. No dependenc
 
 ## Deploy
 
-Push to `main`, then enable GitHub Pages (Source: `main` / root).
+Deployed via Vercel, connected to the `main` branch. Pushing to `main` triggers a production deploy — no build command or output directory needed, it's a static `index.html` at the repo root.
