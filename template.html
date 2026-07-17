@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Francis Dogani — UGC Creator & Professional Athlete</title>
+<meta name="description" content="Francis Dogani — professional basketball player and UGC creator. Authentic talking-head videos that drive engagement and feel native to TikTok, Instagram Reels, and YouTube Shorts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e0d0b;
+  --surface:#17140f;
+  --surface-2:#1e1a13;
+  --line:#2b2519;
+  --orange:#f26b1d;
+  --orange-soft:#ff8a3d;
+  --chalk:#efe7da;
+  --muted:#9a9184;
+  --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--chalk);
+  font-family:'Archivo',system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{max-width:960px}}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,13,11,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 20px;max-width:960px;margin:0 auto;
+}
+.topbar .mark{
+  font-family:'Anton',sans-serif;
+  font-size:17px;letter-spacing:.06em;text-transform:uppercase;
+  text-decoration:none;
+}
+.topbar .mark span{color:var(--orange)}
+.btn{
+  display:inline-block;
+  background:var(--orange);
+  color:var(--ink);
+  font-weight:700;font-size:14px;
+  padding:10px 20px;border-radius:999px;
+  text-decoration:none;
+  transition:transform .15s ease, background .15s ease;
+}
+.btn:hover{background:var(--orange-soft);transform:translateY(-1px)}
+.btn-ghost{
+  background:transparent;color:var(--chalk);
+  border:1px solid var(--line);
+}
+.btn-ghost:hover{background:var(--surface-2);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:56px 0 48px}
+.hero-court{
+  position:absolute;inset:0;pointer-events:none;opacity:.5;
+}
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--orange);
+  margin-bottom:16px;
+}
+.hero h1{
+  font-family:'Anton',sans-serif;
+  font-size:clamp(52px,13vw,104px);
+  line-height:.95;
+  letter-spacing:.01em;
+  text-transform:uppercase;
+  margin-bottom:20px;
+}
+.hero h1 .accent{color:var(--orange)}
+.hero .lede{
+  font-size:17px;color:var(--chalk);
+  max-width:44ch;margin-bottom:28px;
+}
+.hero .lede strong{color:var(--orange-soft);font-weight:600}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+
+.hero-grid{position:relative;z-index:1}
+@media(min-width:900px){
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+}
+
+/* the key — free-throw lane frame for the headshot */
+.key-frame{
+  margin:40px auto 0;
+  width:min(240px,64vw);
+  position:relative;
+}
+@media(min-width:900px){.key-frame{margin-top:0}}
+.key-frame .arc{
+  width:100%;aspect-ratio:2/1;
+  border:2px solid var(--orange);
+  border-bottom:none;
+  border-radius:999px 999px 0 0;
+  position:relative;
+}
+.key-frame .lane{
+  border:2px solid var(--orange);
+  border-top:none;
+  padding:10px;
+  background:var(--surface);
+}
+.key-frame .lane img{
+  width:100%;aspect-ratio:1/1;object-fit:cover;
+  filter:saturate(.92);
+}
+.key-frame figcaption{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);text-align:center;margin-top:12px;
+}
+
+/* ---------- scoreboard metrics ---------- */
+.scoreboard{
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  background:var(--surface);
+}
+.scoreboard-inner{
+  display:grid;grid-template-columns:1fr 1fr;
+  max-width:960px;margin:0 auto;
+}
+@media(min-width:700px){.scoreboard-inner{grid-template-columns:repeat(4,1fr)}}
+.stat{
+  padding:24px 20px;
+  border-bottom:1px solid var(--line);
+}
+.stat:nth-child(odd){border-right:1px solid var(--line)}
+@media(min-width:700px){
+  .stat{border-bottom:none;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:none}
+}
+.stat .num{
+  font-family:'Anton',sans-serif;
+  font-size:34px;line-height:1;
+  color:var(--orange);
+  font-variant-numeric:tabular-nums;
+  margin-bottom:6px;
+}
+.stat .lbl{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);
+}
+
+/* ---------- sections ---------- */
+section{padding:64px 0}
+.sec-head{margin-bottom:32px}
+.sec-head .eyebrow{margin-bottom:10px}
+.sec-head h2{
+  font-family:'Anton',sans-serif;
+  font-size:clamp(30px,6vw,44px);
+  text-transform:uppercase;letter-spacing:.01em;
+  line-height:1.05;
+}
+.about p{color:var(--muted);max-width:60ch;margin-bottom:16px;font-size:16.5px}
+.about p strong{color:var(--chalk);font-weight:600}
+
+/* ---------- video grid ---------- */
+.vgrid{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;
+}
+@media(min-width:700px){.vgrid{grid-template-columns:repeat(3,1fr);gap:18px}}
+.vcard{
+  position:relative;display:block;
+  aspect-ratio:9/16;
+  border-radius:var(--radius);
+  overflow:hidden;
+  background:var(--surface-2);
+  border:1px solid var(--line);
+  text-decoration:none;
+  transition:transform .2s ease, border-color .2s ease;
+}
+.vcard:hover{transform:translateY(-3px);border-color:var(--orange)}
+.vcard img{width:100%;height:100%;object-fit:cover}
+.vcard .tag{
+  position:absolute;left:10px;top:10px;z-index:2;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(14,13,11,.82);
+  color:var(--chalk);
+  padding:6px 10px;border-radius:999px;
+  border:1px solid var(--line);
+}
+.vcard .play{
+  position:absolute;inset:0;display:grid;place-items:center;z-index:1;
+}
+.vcard .play svg{
+  width:44px;height:44px;
+  filter:drop-shadow(0 4px 14px rgba(0,0,0,.5));
+  transition:transform .2s ease;
+}
+.vcard:hover .play svg{transform:scale(1.1)}
+.vcard .cover{
+  position:absolute;inset:0;
+  display:grid;place-items:end center;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(242,107,29,.18), transparent 60%),
+    var(--surface-2);
+}
+.vcard .cover span{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);padding-bottom:16px;
+}
+.vcard .viewpost{
+  position:absolute;left:10px;bottom:10px;z-index:2;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(14,13,11,.82);
+  color:var(--chalk);
+  padding:6px 10px;border-radius:999px;
+  border:1px solid var(--line);
+  transition:border-color .2s ease;
+}
+.vcard:hover .viewpost{border-color:var(--orange)}
+/* placeholder state — remove .is-placeholder when the real thumb goes in */
+.vcard.is-placeholder{
+  border-style:dashed;border-color:#3a3223;
+  display:grid;place-items:center;
+  pointer-events:none;
+}
+.vcard.is-placeholder .ph{
+  text-align:center;padding:16px;
+}
+.vcard.is-placeholder .ph .tag2{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--orange);margin-bottom:8px;
+}
+.vcard.is-placeholder .ph p{font-size:12px;color:var(--muted)}
+
+/* ---------- collaborations ---------- */
+.collabs{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:14px;
+}
+@media(min-width:700px){.collabs{grid-template-columns:repeat(4,1fr);gap:24px}}
+.collab{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:22px 12px;
+  text-align:center;
+  transition:border-color .2s ease;
+}
+.collab:hover{border-color:var(--orange)}
+.collab img{
+  width:72px;height:72px;border-radius:50%;
+  object-fit:cover;margin:0 auto 14px;
+  border:1px solid var(--line);
+}
+@media(min-width:700px){.collab img{width:96px;height:96px}}
+.collab .name{
+  font-weight:600;font-size:13px;letter-spacing:.02em;
+}
+@media(min-width:700px){.collab .name{font-size:15px}}
+.collab-note{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--muted);margin-top:20px;
+}
+
+/* ---------- lifestyle ---------- */
+.lgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:700px){.lgrid{grid-template-columns:repeat(4,1fr);gap:18px}}
+.lcard{
+  aspect-ratio:3/4;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);background:var(--surface-2);
+}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.lcard:hover img{transform:scale(1.04)}
+
+/* ---------- strengths ---------- */
+.strengths{display:grid;gap:14px}
+@media(min-width:700px){.strengths{grid-template-columns:1fr 1fr;gap:18px}}
+.strength{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-left:3px solid var(--orange);
+  border-radius:0 var(--radius) var(--radius) 0;
+  padding:20px 22px;
+}
+.strength h3{
+  font-size:16px;font-weight:700;margin-bottom:6px;letter-spacing:.01em;
+}
+.strength p{font-size:14px;color:var(--muted)}
+
+.checklist{
+  margin-top:28px;
+  display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;
+}
+@media(min-width:700px){.checklist{grid-template-columns:repeat(2,1fr)}}
+.checklist li{
+  list-style:none;font-size:14px;color:var(--chalk);
+  display:flex;gap:10px;align-items:flex-start;
+}
+.checklist li::before{
+  content:"";flex:none;width:16px;height:16px;margin-top:4px;
+  background:var(--orange);
+  clip-path:polygon(14% 44%, 0 62%, 40% 100%, 100% 16%, 84% 4%, 40% 70%);
+}
+
+/* ---------- services ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  font-size:13px;font-weight:500;
+  border:1px solid var(--line);
+  background:var(--surface);
+  padding:9px 16px;border-radius:999px;
+  color:var(--chalk);
+}
+
+/* ---------- contact ---------- */
+.contact{
+  background:var(--surface);
+  border-top:1px solid var(--line);
+}
+.contact .big-mail{
+  font-family:'Anton',sans-serif;
+  font-size:clamp(20px,5vw,40px);
+  text-transform:none;
+  color:var(--orange);
+  text-decoration:none;
+  word-break:break-all;
+  display:inline-block;
+  margin:8px 0 24px;
+  border-bottom:2px solid transparent;
+  transition:border-color .2s ease;
+}
+.contact .big-mail:hover{border-color:var(--orange)}
+.contact-meta{
+  display:grid;gap:18px;margin-top:8px;
+}
+@media(min-width:700px){.contact-meta{grid-template-columns:1fr 1fr}}
+.contact-meta .k{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:6px;
+}
+.contact-meta .v{font-size:15px}
+.contact-meta a{color:var(--chalk);text-decoration:none;border-bottom:1px solid var(--line)}
+.contact-meta a:hover{border-color:var(--orange)}
+.avail{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.avail span{
+  font-size:12.5px;border:1px solid var(--line);
+  padding:6px 12px;border-radius:999px;color:var(--muted);
+}
+
+footer{
+  padding:28px 20px 44px;
+  text-align:center;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:#5c554a;
+}
+
+/* reveal on scroll — respects reduced motion */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="mark" href="#top">Francis <span>Dogani</span></a>
+    <a class="btn" href="mailto:FrancisDogani0@gmail.com">Book Francis</a>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <svg class="hero-court" viewBox="0 0 960 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#2b2519" stroke-width="2">
+      <path d="M -80 560 A 560 560 0 0 1 1040 560"/>
+      <path d="M 160 560 A 320 320 0 0 1 800 560"/>
+      <circle cx="480" cy="560" r="120"/>
+    </g>
+  </svg>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Professional Athlete &bull; UGC Creator</p>
+      <h1>Francis<br><span class="accent">Dogani</span></h1>
+      <p class="lede">Authentic <strong>talking-head videos</strong> that drive engagement and feel native to TikTok, Instagram Reels, and YouTube Shorts.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#content">Watch my work</a>
+        <a class="btn btn-ghost" href="mailto:FrancisDogani0@gmail.com">Get in touch</a>
+      </div>
+    </div>
+    <figure class="key-frame">
+      <div class="arc"></div>
+      <div class="lane">
+        <img src="{{HEADSHOT}}" alt="Francis Dogani headshot">
+      </div>
+      <figcaption>California, USA / Abroad</figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- ============ SCOREBOARD ============ -->
+<div class="scoreboard" aria-label="Performance stats">
+  <div class="scoreboard-inner">
+    <div class="stat"><div class="num">950K</div><div class="lbl">Organic views in a month</div></div>
+    <div class="stat"><div class="num">300+</div><div class="lbl">Followers gained / mo</div></div>
+    <div class="stat"><div class="num">Pro</div><div class="lbl">Basketball player</div></div>
+    <div class="stat"><div class="num">4</div><div class="lbl">Brand collaborations</div></div>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">About</p>
+      <h2>Content people actually watch</h2>
+    </div>
+    <div class="reveal">
+      <p>I'm Francis Dogani, a <strong>professional basketball player, coach, and content creator</strong> based in California. I create high-retention short-form content that blends storytelling, performance, fitness, lifestyle, tech, and consumer products into videos that don't feel like ads.</p>
+      <p>Because my background is in high-level athletics, I'm comfortable speaking naturally on camera, following creative briefs, and producing authentic content quickly. Whether it's talking-head videos, product demonstrations, lifestyle integrations, or storytelling content, I make videos that feel native to the platform while still delivering marketing results.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTENT ============ -->
+<section id="content" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Content Examples</p>
+      <h2>Selected work</h2>
+    </div>
+    <div class="vgrid reveal">
+      <a class="vcard" href="https://www.instagram.com/reel/DVlO_akjObc/" target="_blank" rel="noopener" aria-label="Talking Head video on Instagram">
+        <span class="tag">Talking Head</span>
+        <img src="{{DVlO_akjObc}}" alt="" loading="lazy">
+        <span class="play"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="23" fill="rgba(14,13,11,.72)" stroke="#f26b1d" stroke-width="2"/><path d="M19 15l14 9-14 9V15z" fill="#efe7da"/></svg></span>
+      </a>
+      <a class="vcard" href="https://www.instagram.com/reel/DacTARwtkw1/" target="_blank" rel="noopener" aria-label="Kyrie AI video on Instagram">
+        <span class="tag">Kyrie AI</span>
+        <img src="{{DacTARwtkw1}}" alt="" loading="lazy">
+        <span class="play"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="23" fill="rgba(14,13,11,.72)" stroke="#f26b1d" stroke-width="2"/><path d="M19 15l14 9-14 9V15z" fill="#efe7da"/></svg></span>
+      </a>
+      <a class="vcard" href="https://www.instagram.com/reel/DVqVYAdlzHB/" target="_blank" rel="noopener" aria-label="Storytelling video on Instagram">
+        <span class="tag">Storytelling</span>
+        <img src="{{DVqVYAdlzHB}}" alt="" loading="lazy">
+        <span class="play"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="23" fill="rgba(14,13,11,.72)" stroke="#f26b1d" stroke-width="2"/><path d="M19 15l14 9-14 9V15z" fill="#efe7da"/></svg></span>
+      </a>
+      <a class="vcard" href="https://www.instagram.com/reel/DWKt-BpjS54/" target="_blank" rel="noopener" aria-label="Fitness video on Instagram">
+        <span class="tag">Fitness</span>
+        <img src="{{DWKt-BpjS54}}" alt="" loading="lazy">
+        <span class="play"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="23" fill="rgba(14,13,11,.72)" stroke="#f26b1d" stroke-width="2"/><path d="M19 15l14 9-14 9V15z" fill="#efe7da"/></svg></span>
+      </a>
+      <a class="vcard" href="https://www.instagram.com/reel/DVc_AXSDLlC/" target="_blank" rel="noopener" aria-label="Basketball That Does Well video on Instagram">
+        <span class="tag">Basketball That Does Well</span>
+        <img src="{{DVc_AXSDLlC}}" alt="" loading="lazy">
+        <span class="play"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="23" fill="rgba(14,13,11,.72)" stroke="#f26b1d" stroke-width="2"/><path d="M19 15l14 9-14 9V15z" fill="#efe7da"/></svg></span>
+      </a>
+      <a class="vcard" href="https://www.instagram.com/p/DaBJo3ZmthU/" target="_blank" rel="noopener" aria-label="Saphe Clothing post on Instagram">
+        <span class="tag">Saphe Clothing</span>
+        <img src="{{THUMB_SAPHE}}" alt="" loading="lazy">
+        <span class="viewpost">View post</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COLLABORATIONS ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Selected Collaborations</p>
+      <h2>Brands I've created for</h2>
+    </div>
+    <div class="collabs reveal">
+      <div class="collab">
+        <img src="{{LIFTOFF}}" alt="Liftoff logo">
+        <div class="name">Liftoff</div>
+      </div>
+      <div class="collab">
+        <img src="{{KYRIE}}" alt="Kyrie AI logo">
+        <div class="name">Kyrie AI</div>
+      </div>
+      <div class="collab">
+        <img src="{{BLUEPRINTS}}" alt="Blueprints Basketball logo">
+        <div class="name">Blueprints Basketball</div>
+      </div>
+      <div class="collab">
+        <img src="{{SAPHE}}" alt="Saphe Clothing logo">
+        <div class="name">Saphe Clothing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIFESTYLE ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Off the Court &amp; On It</p>
+      <h2>The person behind the content</h2>
+    </div>
+    <div class="lgrid reveal">
+      <div class="lcard"><img src="{{LIFE_JUMPSHOT}}" alt="Francis shooting during a professional game" loading="lazy"></div>
+      <div class="lcard"><img src="{{LIFE_ROOFTOP}}" alt="Francis on a rooftop overlooking a city skyline at night" loading="lazy"></div>
+      <div class="lcard"><img src="{{LIFE_INTUIT}}" alt="Francis outside Intuit Dome" loading="lazy"></div>
+      <div class="lcard"><img src="{{LIFE_FRANCHISE}}" alt="Francis in a Franchise tee at night" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STRENGTHS ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Strengths</p>
+      <h2>What I bring on camera</h2>
+    </div>
+    <div class="strengths reveal">
+      <div class="strength">
+        <h3>Authentic talking-head content</h3>
+        <p>Natural delivery that doesn't feel scripted — consistently my highest-performing format.</p>
+      </div>
+      <div class="strength">
+        <h3>On-camera presence</h3>
+        <p>Professional athlete with confidence and calm on camera that keeps viewers engaged.</p>
+      </div>
+      <div class="strength">
+        <h3>Storytelling</h3>
+        <p>I turn product features into relatable stories instead of traditional advertisements.</p>
+      </div>
+      <div class="strength">
+        <h3>Fast, reliable turnaround</h3>
+        <p>Multiple pieces of quality vertical content per week, optimized for TikTok, Reels, and Shorts.</p>
+      </div>
+    </div>
+    <ul class="checklist reveal">
+      <li>Built-in athlete credibility</li>
+      <li>Understands retention and hooks</li>
+      <li>Follows briefs, adds creative ideas</li>
+      <li>Easy communication</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Services</p>
+      <h2>What I create</h2>
+    </div>
+    <div class="chips reveal">
+      <span class="chip">UGC Videos</span>
+      <span class="chip">Talking Head Ads</span>
+      <span class="chip">Product Demonstrations</span>
+      <span class="chip">Testimonial-Style Content</span>
+      <span class="chip">TikTok Content</span>
+      <span class="chip">Instagram Reels</span>
+      <span class="chip">Organic Social Videos</span>
+      <span class="chip">Short-Form Video Creation</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's make something people watch</h2>
+    </div>
+    <div class="reveal">
+      <a class="big-mail" href="mailto:FrancisDogani0@gmail.com">FrancisDogani0@gmail.com</a>
+      <div class="contact-meta">
+        <div>
+          <div class="k">Instagram</div>
+          <div class="v"><a href="https://www.instagram.com/_francis0_" target="_blank" rel="noopener">@_francis0_</a></div>
+        </div>
+        <div>
+          <div class="k">Location</div>
+          <div class="v">California, USA / Abroad</div>
+        </div>
+      </div>
+      <div style="margin-top:28px">
+        <div class="k" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px">Available for</div>
+        <div class="avail">
+          <span>Monthly retainers</span>
+          <span>One-off campaigns</span>
+          <span>Whitelisting</span>
+          <span>Organic UGC</span>
+          <span>Paid social creatives</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>Francis Dogani &mdash; UGC Creator &amp; Professional Athlete</footer>
+
+<script>
+// scroll reveal
+const io = new IntersectionObserver((es)=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
